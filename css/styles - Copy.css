@@ -1,0 +1,22 @@
+html {
+    box-sizing:border-box;
+}
+
+*, *:before, *:after {
+    box-sizing:inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+.greeb {
+    background-color: #8AA449;
+    padding: 10px;
+    border: 10px solid #F5dd88;
+}
+
+.wrapper{
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+}
